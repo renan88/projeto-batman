@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Turret+Road:wght@200;300;400;500;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+body {
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+}
+
+header {
+    background-color: #2f2f2f;
+    padding: 20px;
+    /*espaçamento interno*/
+    font-family: serif;
+}
+
+h1 {
+    color: rgb(255, 255, 255);
+    font-family: "Bodoni Moda", serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+}
+
+h2 {
+    color: rgb(255, 255, 255);
+}
+
+h3 {
+    color: rgb(255, 255, 255);
+}
+
+p {
+    color: rgb(255, 255, 255);
+    font-family: "Turret Road", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+footer {
+    font-size: 14px;
+    color: rgb(255, 255, 255);
+}
+
+#personagens h2 {
+    font-family: serif;
+    color: rgb(208, 255, 213);
+}
+
+#personagens {
+    background-image: url(./imagens/Batman\ \(1\).jpg);
+    /*background-size mexe no tamanho do plano/imagem | cover = esticar a imagem | contain = mantem original background-repeat: tira a repetição ou coloca a repetição | no-reapet = impede que a imagem se repita background-position: altera a posição da minha imagem | left, right, center;*/
+}
+
+#filmes {
+    background-image: url(./imagens/Batman-O-Cavaleiro-das-Trevas.jpg);
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    /*tirar o sublinhado do texto*/
+    display: inline-block;
+    /*ativar o display*/
+    margin: 10px;
+    /*aumentar o espaçamento entre as ancoras*/
+    padding: 10px 20px;
+    /*aumentar o espaçamento interno*/
+    background-color: #1e1e1e;
+    border-radius: 15%;
+}
+
+nav a:hover {
+    background-color: #3a3a3a;
+}
+
+.card {
+    display: inline-block;
+    width: 250px;
+    margin: 15px;
+    padding: 10px;
+    background-color: rgb(40, 44, 40);
+}
+
+.card img {
+    width: 100%;
+    object-fit: cover;
+    height: 300px;
+
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
